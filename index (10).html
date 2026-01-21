@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang Đăng Nhập Tiếng Việt</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f90606",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#230f0f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 dark:border-b-zinc-800 bg-white dark:bg-zinc-900 px-6 lg:px-10 py-3 w-full">
+<div class="flex items-center gap-4 text-zinc-900 dark:text-white">
+  <img src="image (2).png" alt="" width="100" height="80"/>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">HONGHAITUANANH</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-zinc-700 dark:text-zinc-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="index.html">Trang chủ</a>
+<a class="text-zinc-700 dark:text-zinc-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="index (8).html">Liên hệ</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Đăng ký</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex items-center justify-center p-4 lg:p-10">
+<div class="max-w-[1000px] w-full grid grid-cols-1 md:grid-cols-2 bg-white dark:bg-zinc-900 rounded-xl overflow-hidden shadow-xl border border-gray-100 dark:border-zinc-800">
+<div class="hidden md:flex flex-col justify-center items-center bg-primary p-12 text-white relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute -top-10 -left-10 w-64 h-64 rounded-full bg-white"></div>
+<div class="absolute -bottom-20 -right-20 w-96 h-96 rounded-full bg-white"></div>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="size-16 mb-6">
+<img src="image (2).png" alt="" width="100" height="80"/>
+</div>
+<h1 class="text-4xl font-bold mb-4">Chào mừng quay trở lại</h1>
+<p class="text-white/80 max-w-xs leading-relaxed">
+                        Truy cập trang quản trị và quản lý không gian làm việc của bạn với nền tảng hiện đại và mạnh mẽ của chúng tôi.
+                    </p>
+</div>
+<div class="mt-auto relative z-10 text-sm text-white/60">
+                    © 2024 ModernBrand Inc.
+                </div>
+</div>
+<div class="flex flex-col p-8 lg:p-12 justify-center">
+<div class="mb-8">
+<h2 class="text-2xl font-bold text-zinc-900 dark:text-white mb-2">Đăng nhập vào tài khoản</h2>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">Vui lòng nhập thông tin để đăng nhập.</p>
+</div>
+<form class="space-y-4">
+<div class="flex flex-col gap-1.5">
+<p class="text-zinc-900 dark:text-zinc-100 text-sm font-medium leading-normal">Địa chỉ Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white dark:bg-zinc-800 focus:outline-0 focus:ring-1 focus:ring-primary border border-gray-200 dark:border-zinc-700 h-12 placeholder:text-zinc-400 p-[15px] text-base font-normal leading-normal" placeholder="name@company.com" type="email"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<p class="text-zinc-900 dark:text-zinc-100 text-sm font-medium leading-normal">Mật khẩu</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white dark:bg-zinc-800 focus:outline-0 focus:ring-1 focus:ring-primary border border-gray-200 dark:border-zinc-700 h-12 placeholder:text-zinc-400 p-[15px] rounded-r-none border-r-0 text-base font-normal leading-normal" placeholder="••••••••" type="password"/>
+<div class="text-zinc-500 flex border border-gray-200 dark:border-zinc-700 dark:bg-zinc-800 items-center justify-center px-4 rounded-r-lg border-l-0 cursor-pointer hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center gap-2">
+<input class="h-4 w-4 rounded border-gray-300 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:border-primary focus:outline-none" id="remember-me" type="checkbox"/>
+<label class="text-zinc-700 dark:text-zinc-300 text-sm font-normal cursor-pointer select-none" for="remember-me">Ghi nhớ đăng nhập</label>
+</div>
+<a class="text-primary text-sm font-semibold hover:underline" href="#">Quên mật khẩu?</a>
+</div>
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-wide hover:bg-primary/90 transition-all shadow-md active:scale-[0.98]" type="submit">
+                        Đăng nhập
+                    </button>
+</form>
+<div class="relative my-8">
+<div class="absolute inset-0 flex items-center">
+<span class="w-full border-t border-gray-200 dark:border-zinc-800"></span>
+</div>
+<div class="relative flex justify-center text-xs uppercase">
+<span class="bg-white dark:bg-zinc-900 px-2 text-zinc-500">HOẶC TIẾP TỤC VỚI</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-zinc-700 h-11 px-4 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<img alt="" class="size-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCExpuLjX-g7MIZR5si1u1o65tdZZEMvlx6QvOrDZ-UAEbdOPZ_aEYJYbK95_Zjc-c7L3GsjzLxfAb7IC0ZO1uJAjLfBx_kVJIuK4hN2bAjerVg-KaCxVwNGJEIXt7IY7dsmb4IWrMLsaJk2ZSiP-gQym_L14538xNZyRxNSLI7pzRPvs5uN5u1R37WAw4H1zKNbkXnR3nhdYCCjYQpyQkB1wR2WO6_3H95weg6qQe5rE44bZHvepx9QU4dEgEefeHS8tfB4irwGg"/>
+<span class="text-sm font-medium">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-zinc-700 h-11 px-4 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors">
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+<span class="text-sm font-medium">GitHub</span>
+</button>
+</div>
+<p class="mt-10 text-center text-sm text-zinc-500 dark:text-zinc-400">
+                    Chưa có tài khoản? 
+                    <a class="text-primary font-bold hover:underline" href="#">Đăng ký miễn phí</a>
+</p>
+</div>
+</div>
+</main>
+<footer style="background:#111; color:#fff; text-align:center; padding:15px 10px; font-size:14px;">
+  © 2026 <strong>Blog Bán Điện Thoại</strong><br>
+  Thiết kế : <strong>Lã Hồng Hải</strong> &amp; <strong>Trần Tuấn Anh</strong>
+</footer>
+
+</body></html>
